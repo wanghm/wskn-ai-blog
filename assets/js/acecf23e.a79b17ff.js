@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkblog=self.webpackChunkblog||[]).push([[903],{1912:s=>{s.exports=JSON.parse('{"blogBasePath":"/wskn-ai-blog/blog","blogTitle":"Blog","authorsListPath":"/wskn-ai-blog/blog/authors"}')}}]);
